@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elite Bar</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#111;
+color:white;
+line-height:1.6;
+}
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:rgba(0,0,0,.85);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+font-size:32px;
+font-weight:bold;
+color:#d4af37;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#d4af37;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:
+linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url('https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+}
+
+.hero h1{
+font-size:70px;
+color:#d4af37;
+}
+
+.hero p{
+font-size:22px;
+margin:20px 0;
+}
+
+.btn{
+display:inline-block;
+padding:15px 40px;
+background:#d4af37;
+color:black;
+text-decoration:none;
+border-radius:40px;
+font-weight:bold;
+}
+
+section{
+padding:100px 10%;
+}
+
+.section-title{
+text-align:center;
+font-size:42px;
+color:#d4af37;
+margin-bottom:40px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:#1b1b1b;
+padding:30px;
+border-radius:15px;
+transition:.3s;
+text-align:center;
+}
+
+.card:hover{
+transform:translateY(-10px);
+border:2px solid #d4af37;
+}
+
+footer{
+background:#000;
+padding:40px;
+text-align:center;
+margin-top:50px;
+}
+
+footer h2{
+color:#d4af37;
+}
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+}
+
+nav{
+margin-top:15px;
+}
+
+nav a{
+display:inline-block;
+margin:8px;
+}
+
+.hero h1{
+font-size:45px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+ELITE BAR
+</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#menu">Menu</a>
+<a href="#gallery">Gallery</a>
+<a href="#reservation">Reservation</a>
+<a href="#contact">Contact</a>
+<a href="#admin">Admin</a>
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+
+<div>
+
+<h1>Luxury Drinks<br>Premium Experience</h1>
+
+<p>
+Welcome to Elite Bar, where every night becomes a celebration.
+</p>
+
+<a href="#reservation" class="btn">
+Reserve A Table
+</a>
+
+</div>
+
+</section>
+<!-- ABOUT SECTION -->
+
+<section id="about">
+
+<h2 class="section-title">About Elite Bar</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Our Story</h3>
+<p>
+Elite Bar is a luxury lounge created for people who love premium drinks,
+delicious meals and unforgettable entertainment.
+</p>
+</div>
+
+<div class="card">
+<h3>Our Mission</h3>
+<p>
+Our mission is to provide world-class hospitality in a stylish and relaxing environment.
+</p>
+</div>
+
+<div class="card">
+<h3>Opening Hours</h3>
+<p>
+Monday - Thursday<br>
+10:00 AM - 11:00 PM<br><br>
+
+Friday - Sunday<br>
+10:00 AM - 2:00 AM
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- MENU SECTION -->
+
+<section id="menu">
+
+<h2 class="section-title">Our Menu</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🍔 Classic Burger</h3>
+<p>Served with crispy fries.</p>
+<h2 style="color:#d4af37;">$15</h2>
+</div>
+
+<div class="card">
+<h3>🥩 Grilled Steak</h3>
+<p>Premium beef with vegetables.</p>
+<h2 style="color:#d4af37;">$28</h2>
+</div>
+
+<div class="card">
+<h3>🍕 Pepperoni Pizza</h3>
+<p>Fresh mozzarella and pepperoni.</p>
+<h2 style="color:#d4af37;">$18</h2>
+</div>
+
+<div class="card">
+<h3>🍝 Creamy Pasta</h3>
+<p>Italian pasta in creamy sauce.</p>
+<h2 style="color:#d4af37;">$16</h2>
+</div>
+
+<div class="card">
+<h3>🍸 Martini</h3>
+<p>Classic premium martini.</p>
+<h2 style="color:#d4af37;">$12</h2>
+</div>
+
+<div class="card">
+<h3>🍹 Mojito</h3>
+<p>Fresh mint, lime and soda.</p>
+<h2 style="color:#d4af37;">$10</h2>
+</div>
+
+</div>
+
+</section>
+<!-- GALLERY SECTION -->
+
+<section id="gallery">
+
+<h2 class="section-title">Gallery</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=800&q=80" width="100%" style="border-radius:10px;">
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=800&q=80" width="100%" style="border-radius:10px;">
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80" width="100%" style="border-radius:10px;">
+</div>
+
+</div>
+
+</section>
+
+<!-- RESERVATION -->
+
+<section id="reservation">
+
+<h2 class="section-title">Reserve A Table</h2>
+
+<form style="max-width:700px;margin:auto;display:flex;flex-direction:column;gap:20px;">
+
+<input type="text" placeholder="Full Name" required style="padding:15px;border-radius:10px;border:none;">
+
+<input type="email" placeholder="Email Address" required style="padding:15px;border-radius:10px;border:none;">
+
+<input type="date" required style="padding:15px;border-radius:10px;border:none;">
+
+<input type="time" required style="padding:15px;border-radius:10px;border:none;">
+
+<textarea placeholder="Special Request" rows="5" style="padding:15px;border-radius:10px;border:none;"></textarea>
+
+<button class="btn" style="border:none;cursor:pointer;">
+Book Now
+</button>
+
+</form>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2 class="section-title">Contact Us</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Address</h3>
+<p>123 Main Street, Your City</p>
+</div>
+
+<div class="card">
+<h3>Phone</h3>
+<p>+1 (555) 123-4567</p>
+</div>
+
+<div class="card">
+<h3>Email</h3>
+<p>info@elitebar.com</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ADMIN -->
+
+<section id="admin">
+
+<h2 class="section-title">Admin Dashboard</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Manage Menu</h3>
+<p>Edit food and drinks.</p>
+</div>
+
+<div class="card">
+<h3>Reservations</h3>
+<p>View customer bookings.</p>
+</div>
+
+<div class="card">
+<h3>Gallery</h3>
+<p>Update gallery images.</p>
+</div>
+
+<div class="card">
+<h3>Messages</h3>
+<p>Read customer enquiries.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>Elite Bar</h2>
+
+<p>Where Every Night Becomes A Celebration</p>
+
+<p>© 2026 Elite Bar. All Rights Reserved.</p>
+
+</footer>
+
+<script>
+
+// Highlight active navigation link
+const links = document.querySelectorAll("nav a");
+
+links.forEach(link=>{
+link.addEventListener("click",()=>{
+links.forEach(a=>a.style.color="white");
+link.style.color="#d4af37";
+});
+});
+
+// Reservation form
+const form = document.querySelector("form");
+
+form.addEventListener("submit",function(e){
+
+e.preventDefault();
+
+alert("Thank you! Your reservation has been received.");
+
+form.reset();
+
+});
+
+</script>
+
+</body>
+</html>
